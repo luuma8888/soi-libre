@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "reportId": "quality-2026-09-01",
-  "generatedAt": "2026-09-01T08:24:31.984Z",
+  "reportId": "quality-2026-12-01",
+  "generatedAt": "2026-12-01T20:36:04.414Z",
   "branch": "main",
   "datasetVersion": "rome72-reference-v0.6.4",
-  "status": "completed_with_warnings",
+  "status": "completed",
   "requestedCodesCount": 72,
   "successfulCodesCount": 72,
   "failedCodesCount": 0,
@@ -104,30 +104,11 @@
     {
       "name": "metiers_details",
       "status": "ok",
-      "count": 69,
+      "count": 72,
       "usedForDataset": true,
       "endpoint": "https://api.francetravail.io/partenaire/rome-metiers/v1/metiers/metier/{CODE_ROME}",
-      "failedCodesCount": 3,
-      "failedCodes": [
-        {
-          "code": "A1203",
-          "status": "unknown",
-          "message": "Detail ROME Metiers limite a code/libelle.",
-          "endpoint": "https://api.francetravail.io/partenaire/rome-metiers/v1/metiers/metier?codeRome=A1203"
-        },
-        {
-          "code": "D1102",
-          "status": "unknown",
-          "message": "Detail ROME Metiers limite a code/libelle.",
-          "endpoint": "https://api.francetravail.io/partenaire/rome-metiers/v1/metiers/metier?codeRome=D1102"
-        },
-        {
-          "code": "H2502",
-          "status": "unknown",
-          "message": "Detail ROME Metiers limite a code/libelle.",
-          "endpoint": "https://api.francetravail.io/partenaire/rome-metiers/v1/metiers/metier?code=H2502"
-        }
-      ]
+      "failedCodesCount": 0,
+      "failedCodes": []
     },
     {
       "name": "metiers",
@@ -184,7 +165,7 @@
       "unknown": 0
     },
     "jobAppellations": {
-      "official_rome_api": 1185,
+      "official_rome_api": 1238,
       "generated_rome": 0,
       "sample_non_official": 0,
       "curated_estimated": 0,
@@ -223,7 +204,7 @@
     "generatedOfficialJobs": 72,
     "sampleJobs": 0,
     "curatedJobs": 0,
-    "generatedOfficialAppellations": 1185,
+    "generatedOfficialAppellations": 1238,
     "generatedOfficialMappings": 72
   },
   "sync": {
@@ -393,18 +374,18 @@
   },
   "summary": {
     "jobs": 72,
-    "appellations": 1185,
-    "rawSkills": 35595,
-    "skills": 2167,
-    "filteredSkills": 2167,
-    "linkedSkills": 1876,
+    "appellations": 1238,
+    "rawSkills": 35787,
+    "skills": 2171,
+    "filteredSkills": 2171,
+    "linkedSkills": 1880,
     "matchableSkills": 500,
-    "knowledge": 14881,
-    "certificationLike": 2252,
-    "workContexts": 191,
-    "linkedContexts": 114,
-    "linkedAppellations": 2370,
-    "officialDescriptions": 69,
+    "knowledge": 14952,
+    "certificationLike": 2254,
+    "workContexts": 194,
+    "linkedContexts": 115,
+    "linkedAppellations": 2476,
+    "officialDescriptions": 72,
     "trainings": 0,
     "certifications": 0,
     "mappings": 72,
@@ -418,8 +399,8 @@
     "regulatedJobsUnresolved": 0,
     "accessContradictions": 0,
     "jobsWithSkillMappings": 72,
-    "jobsWithContextMappings": 69,
-    "jobsWithAppellationMappings": 69,
+    "jobsWithContextMappings": 72,
+    "jobsWithAppellationMappings": 72,
     "marketIndicators": 0
   },
   "completeness": {
@@ -427,7 +408,7 @@
       "status": "connected",
       "count": 72,
       "expected": 72,
-      "score": 0.74,
+      "score": 0.75,
       "label": "Métiers : 72/72"
     },
     "skills": {
@@ -443,19 +424,19 @@
     },
     "contexts": {
       "status": "connected",
-      "count": 191,
-      "linkedCount": 114,
-      "jobsWithData": 69,
-      "score": 0.96,
-      "label": "Contextes : 114 liés aux 72 métiers, 191 globaux"
+      "count": 194,
+      "linkedCount": 115,
+      "jobsWithData": 72,
+      "score": 1,
+      "label": "Contextes : 115 liés aux 72 métiers, 194 globaux"
     },
     "appellations": {
       "status": "connected",
-      "count": 1185,
-      "linkedCount": 2370,
-      "jobsWithData": 69,
-      "score": 0.96,
-      "label": "Appellations : 2370 liées aux 72 métiers"
+      "count": 1238,
+      "linkedCount": 2476,
+      "jobsWithData": 72,
+      "score": 1,
+      "label": "Appellations : 2476 liées aux 72 métiers"
     },
     "trainings": {
       "status": "source_not_connected",
@@ -473,9 +454,9 @@
     },
     "global": {
       "status": "usable",
-      "score": 0.92,
-      "globalCompletionScore": 0.92,
-      "label": "Complétude globale : 92%"
+      "score": 0.94,
+      "globalCompletionScore": 0.94,
+      "label": "Complétude globale : 94%"
     }
   },
   "accessCatalogExplanation": {
@@ -487,17 +468,17 @@
   "coverage": {
     "jobsWithSkillsCount": 72,
     "jobsWithSkillsRatio": 1,
-    "jobsWithContextsCount": 69,
-    "jobsWithContextsRatio": 0.96,
+    "jobsWithContextsCount": 72,
+    "jobsWithContextsRatio": 1,
     "linkedJobsWithSkillsCount": 72,
-    "linkedJobsWithContextsCount": 69,
-    "linkedJobsWithAppellationsCount": 69,
-    "jobsWithOfficialDescriptionCount": 69,
-    "jobsWithOfficialDescriptionRatio": 0.96,
+    "linkedJobsWithContextsCount": 72,
+    "linkedJobsWithAppellationsCount": 72,
+    "jobsWithOfficialDescriptionCount": 72,
+    "jobsWithOfficialDescriptionRatio": 1,
     "jobsWithActivitiesCount": 0,
     "jobsWithActivitiesRatio": 0,
-    "jobsWithAppellationsCount": 69,
-    "jobsWithAppellationsRatio": 0.96,
+    "jobsWithAppellationsCount": 72,
+    "jobsWithAppellationsRatio": 1,
     "jobsWithRelatedJobsCount": 0,
     "jobsWithRelatedJobsRatio": 0,
     "jobsWithDiplomaLevelCount": 0,
@@ -505,31 +486,9 @@
     "jobsWithMarketDataCount": 0,
     "jobsWithMarketDataRatio": 0
   },
-  "completenessScore": 0.92,
-  "globalCompletionScore": 0.92,
-  "missingMapping": [
-    {
-      "jobId": "rome-A1203",
-      "romeCode": "A1203",
-      "title": "Agent / Agente d'entretien des espaces verts",
-      "missingSkills": false,
-      "missingContexts": true
-    },
-    {
-      "jobId": "rome-D1102",
-      "romeCode": "D1102",
-      "title": "Boulanger / Boulangère",
-      "missingSkills": false,
-      "missingContexts": true
-    },
-    {
-      "jobId": "rome-H2502",
-      "romeCode": "H2502",
-      "title": "Ingénieur / Ingénieure de production",
-      "missingSkills": false,
-      "missingContexts": true
-    }
-  ],
+  "completenessScore": 0.94,
+  "globalCompletionScore": 0.94,
+  "missingMapping": [],
   "topMissingFields": [
     {
       "field": "activities",
@@ -550,38 +509,10 @@
       "field": "relatedJobs",
       "count": 72,
       "ratio": 1
-    },
-    {
-      "field": "description",
-      "count": 3,
-      "ratio": 0.04
-    },
-    {
-      "field": "appellations",
-      "count": 3,
-      "ratio": 0.04
-    },
-    {
-      "field": "workContexts",
-      "count": 3,
-      "ratio": 0.04
-    },
-    {
-      "field": "accessConditions",
-      "count": 3,
-      "ratio": 0.04
     }
   ],
   "issues": [],
-  "warnings": [
-    {
-      "id": "optional_metiers_details_partial-metiers-details",
-      "severity": "warning",
-      "type": "optional_metiers_details_partial",
-      "target": "metiers_details",
-      "message": "metiers_details partiellement exploitable : 3 code(s) sans donnée enrichie."
-    }
-  ],
+  "warnings": [],
   "recommendations": [
     "Ce corpus ROME genere est utilisable pour tester la chaine officielle, mais reste partiel tant que peu de codes sont synchronises.",
     "Les tags de valeurs, envies et contraintes sont des deductions techniques : les verifier avant usage professionnel.",

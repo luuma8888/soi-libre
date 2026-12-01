@@ -29,8 +29,19 @@
         "value": "A120"
       }
     ],
-    "appellations": [],
-    "description": null,
+    "appellations": [
+      "Agent / Agente technique (espaces verts)",
+      "Adjoint / Adjointe technique (espaces verts)",
+      "Technicien / Technicienne espaces verts",
+      "Agent / Agente d'entretien des espaces verts",
+      "Jardinier municipal / Jardinière municipale",
+      "Aide jardinier / Aide jardinière",
+      "Manœuvre des espaces verts",
+      "Ouvrier / Ouvrière d'entretien des espaces verts",
+      "Ouvrier / Ouvrière des espaces verts",
+      "Agent / Agente d'entretien des parcs et jardins"
+    ],
+    "description": "L'agent d'entretien des espaces verts maintient la propreté, embellit les espaces verts, les parcs et jardins et participe à la préservation de l'environnement.\\nRéalise des opérations de plantation, de taille et d'élagage pour favoriser la croissance et la santé des végétaux\\nEffectue la tonte et le ramassage des feuilles\\nApplique les traitements phytosanitaires nécessaires pour préserver les plantes des maladies et des parasites\\nAssure la propreté des lieux en ramassant les déchets et en effectuant des travaux de nettoyage",
     "activities": [],
     "skillGroups": [
       {
@@ -319,7 +330,16 @@
       "knowledge-rome-490653",
       "knowledge-rome-522040"
     ],
-    "workContexts": [],
+    "workContexts": [
+      "ctx-rome-300783",
+      "ctx-rome-300794",
+      "ctx-rome-38055",
+      "ctx-rome-300795",
+      "ctx-rome-300806",
+      "ctx-rome-403103",
+      "ctx-rome-403104",
+      "ctx-rome-405285"
+    ],
     "constraints": {
       "source": "computed_low_confidence",
       "physical": {
@@ -347,9 +367,9 @@
       }
     },
     "accessConditions": {
-      "text": null,
-      "source": "unknown",
-      "confidence": 0
+      "text": "Cet emploi est accessible sans qualification. Des formations de niveau CAP à Bac dans le domaine de l'aménagement paysager peuvent cependant en faciliter l'accès. \\nDes Certificats d'aptitude à la conduite en sécurité (CACES) peuvent être demandées pour la conduite d'engins.\\nLe permis de conduire peut également être nécessaire.",
+      "source": "official_rome_api",
+      "confidence": 0.8
     },
     "physicalConstraints": {
       "level": "medium",
@@ -423,23 +443,23 @@
     ],
     "source": "official_rome_api",
     "provenance": "generated_rome",
-    "confidence": 0.53,
+    "confidence": 0.92,
     "fieldSources": {
       "id": "official_rome_api",
       "romeCode": "official_rome_api",
       "title": "official_rome_api",
       "domain": "official_rome_api",
       "family": "computed",
-      "appellations": "official_detail_unavailable",
-      "description": "official_detail_unavailable",
+      "appellations": "official_rome_api",
+      "description": "official_rome_api",
       "activities": "not_available_in_connected_sources",
       "requiredSkills": "official_rome_api",
       "optionalSkills": "unknown",
       "softSkills": "official_rome_api",
       "knowledge": "official_rome_api",
-      "workContexts": "official_detail_unavailable",
+      "workContexts": "official_rome_api",
       "constraints": "computed_low_confidence",
-      "accessConditions": "official_detail_unavailable",
+      "accessConditions": "official_rome_api",
       "requiredDiplomaLevel": "not_available_in_connected_sources",
       "recommendedDiplomaLevel": "not_available_in_connected_sources",
       "requiredCertifications": "not_available_in_connected_sources",
@@ -448,7 +468,10 @@
       "transitionTags": "computed",
       "interestTags": "computed",
       "valueTags": "computed",
-      "market": "unknown"
+      "market": "unknown",
+      "romeAppellationRefs": "official_rome_api",
+      "romeWorkContextRefs": "official_rome_api",
+      "romeWorkContextLabels": "official_rome_api"
     },
     "romeSkillLabels": {
       "required": [
@@ -903,8 +926,118 @@
         "rawType": "SAVOIR"
       }
     ],
-    "romeWorkContextRefs": [],
-    "romeAppellationRefs": [],
+    "romeWorkContextRefs": [
+      {
+        "officialId": "300783",
+        "label": "En extérieur",
+        "sourcePath": "$[1][0]",
+        "rawType": "CONDITIONS_TRAVAIL"
+      },
+      {
+        "officialId": "300794",
+        "label": "Manipulation d'un engin, équipement ou outil dangereux",
+        "sourcePath": "$[1][1]",
+        "rawType": "CONDITIONS_TRAVAIL"
+      },
+      {
+        "officialId": "38055",
+        "label": "Port d'équipement de protection individuelle (EPI) : gants, chaussures, casque, protections auditives",
+        "sourcePath": "$[1][2]",
+        "rawType": "CONDITIONS_TRAVAIL"
+      },
+      {
+        "officialId": "300795",
+        "label": "Port et manipulation de charges lourdes ou encombrantes",
+        "sourcePath": "$[1][3]",
+        "rawType": "CONDITIONS_TRAVAIL"
+      },
+      {
+        "officialId": "300806",
+        "label": "Travail en journée",
+        "sourcePath": "$[1][4]",
+        "rawType": "HORAIRE_ET_DUREE_TRAVAIL"
+      },
+      {
+        "officialId": "403103",
+        "label": "Salarié secteur privé (CDI, CDD)",
+        "sourcePath": "$[1][5]",
+        "rawType": "STATUT_EMPLOI"
+      },
+      {
+        "officialId": "403104",
+        "label": "Salarié secteur public",
+        "sourcePath": "$[1][6]",
+        "rawType": "STATUT_EMPLOI"
+      },
+      {
+        "officialId": "405285",
+        "label": "Collectivités territoriales",
+        "sourcePath": "$[1][7]",
+        "rawType": "TYPE_STRUCTURE_ACCUEIL"
+      }
+    ],
+    "romeAppellationRefs": [
+      {
+        "officialId": "510746",
+        "label": "Agent / Agente technique (espaces verts)",
+        "sourcePath": "$[0][0]",
+        "rawType": null
+      },
+      {
+        "officialId": "510747",
+        "label": "Adjoint / Adjointe technique (espaces verts)",
+        "sourcePath": "$[0][1]",
+        "rawType": null
+      },
+      {
+        "officialId": "488644",
+        "label": "Technicien / Technicienne espaces verts",
+        "sourcePath": "$[0][2]",
+        "rawType": null
+      },
+      {
+        "officialId": "488643",
+        "label": "Agent / Agente d'entretien des espaces verts",
+        "sourcePath": "$[0][3]",
+        "rawType": null
+      },
+      {
+        "officialId": "488832",
+        "label": "Jardinier municipal / Jardinière municipale",
+        "sourcePath": "$[0][4]",
+        "rawType": null
+      },
+      {
+        "officialId": "38436",
+        "label": "Aide jardinier / Aide jardinière",
+        "sourcePath": "$[0][5]",
+        "rawType": null
+      },
+      {
+        "officialId": "38437",
+        "label": "Manœuvre des espaces verts",
+        "sourcePath": "$[0][6]",
+        "rawType": null
+      },
+      {
+        "officialId": "17475",
+        "label": "Ouvrier / Ouvrière d'entretien des espaces verts",
+        "sourcePath": "$[0][7]",
+        "rawType": null
+      },
+      {
+        "officialId": "17480",
+        "label": "Ouvrier / Ouvrière des espaces verts",
+        "sourcePath": "$[0][8]",
+        "rawType": null
+      },
+      {
+        "officialId": "10675",
+        "label": "Agent / Agente d'entretien des parcs et jardins",
+        "sourcePath": "$[0][9]",
+        "rawType": null
+      }
+    ],
     "romeCertificationRefs": {
       "required": [],
       "recommended": []
@@ -943,46 +1076,49 @@
       "Bac pro conduite de productions horticoles (arbres, arbustes, fruits, fleurs, légumes)",
       "Titre professionnel ouvrier paysagiste"
     ],
-    "romeWorkContextLabels": [],
+    "romeWorkContextLabels": [
+      "En extérieur",
+      "Manipulation d'un engin, équipement ou outil dangereux",
+      "Port d'équipement de protection individuelle (EPI) : gants, chaussures, casque, protections auditives",
+      "Port et manipulation de charges lourdes ou encombrantes",
+      "Travail en journée",
+      "Salarié secteur privé (CDI, CDD)",
+      "Salarié secteur public",
+      "Collectivités territoriales"
+    ],
     "dataQuality": {
       "status": "generated_partial",
       "missingFields": [
-        "description",
         "activities",
-        "appellations",
-        "workContexts",
-        "accessConditions",
         "requiredDiplomaLevel",
         "recommendedDiplomaLevel"
       ],
       "warnings": [
         "official_rome_generated",
         "computed_constraints_to_verify",
-        "official_detail_unavailable",
-        "missing_description",
         "missing_activities",
-        "missing_appellations",
-        "missing_workContexts",
-        "missing_accessConditions",
         "missing_requiredDiplomaLevel",
         "missing_recommendedDiplomaLevel"
       ],
-      "completenessScore": 0.56,
-      "confidence": 0.53,
+      "completenessScore": 0.81,
+      "confidence": 0.92,
+      "normalizer": "normalizeOfficialRomeJob",
       "relationIndexesAvailable": {
         "skills": true,
-        "contexts": false
+        "contexts": true
       }
     },
     "missingFields": [
-      "description",
       "activities",
-      "appellations",
-      "workContexts",
-      "accessConditions",
       "requiredDiplomaLevel",
       "recommendedDiplomaLevel"
-    ]
+    ],
+    "officialDescription": {
+      "definition": "L'agent d'entretien des espaces verts maintient la propreté, embellit les espaces verts, les parcs et jardins et participe à la préservation de l'environnement.\\nRéalise des opérations de plantation, de taille et d'élagage pour favoriser la croissance et la santé des végétaux\\nEffectue la tonte et le ramassage des feuilles\\nApplique les traitements phytosanitaires nécessaires pour préserver les plantes des maladies et des parasites\\nAssure la propreté des lieux en ramassant les déchets et en effectuant des travaux de nettoyage",
+      "purpose": null,
+      "characteristicsSummary": null,
+      "source": "official_rome_api"
+    }
   },
   {
     "id": "rome-A1414",
@@ -4309,8 +4445,16 @@
         "value": "D1102"
       }
     ],
-    "appellations": [],
-    "description": null,
+    "appellations": [
+      "Boulanger-viennoisier / Boulangère-viennoisière",
+      "Boulanger-pâtissier / Boulangère-pâtissière",
+      "Ouvrier boulanger / Ouvrière boulangère",
+      "Aide-boulanger / Aide-boulangère",
+      "Boulanger / Boulangère",
+      "Boulanger-pâtissier-traiteur / Boulangère-pâtissière-traiteuse",
+      "Boulanger-traiteur / Boulangère-traiteuse"
+    ],
+    "description": "Le Boulanger, artisan essentiel de notre quotidien, transforme et valorise les matières premières pour régaler nos papilles.\\nPrépare et réalise des produits de boulangerie et de viennoiserie selon les règles d'hygiène et de sécurité alimentaires\\nConçoit de nouvelles recettes de pains et viennoiseries pour diversifier l'offre\\nGère les stocks de matières premières et commande les fournitures nécessaires\\nAssure la cuisson optimale de chaque produit pour garantir la meilleure qualité\\nPeut effectuer la vente de produits de boulangerie et viennoiserie\\nPeut gérer un commerce de détail alimentaire (boulangerie, boulangerie-pâtisserie, ...)",
     "activities": [],
     "skillGroups": [
       {
@@ -4561,7 +4705,16 @@
       "knowledge-rome-490768",
       "knowledge-rome-490766"
     ],
-    "workContexts": [],
+    "workContexts": [
+      "ctx-rome-300795",
+      "ctx-rome-300800",
+      "ctx-rome-300803",
+      "ctx-rome-23376",
+      "ctx-rome-403095",
+      "ctx-rome-403103",
+      "ctx-rome-405307",
+      "ctx-rome-300811"
+    ],
     "constraints": {
       "source": "computed_low_confidence",
       "physical": {
@@ -4590,9 +4743,9 @@
       }
     },
     "accessConditions": {
-      "text": null,
-      "source": "unknown",
-      "confidence": 0
+      "text": "Cet emploi est accessible avec un CAP Boulanger ou un Brevet Professionnel Boulanger. Des spécialisations comme la Mention Complémentaire Boulangerie spécialisée ou le BTM (Brevet Technique des Métiers) Boulanger peuvent être des atouts.",
+      "source": "official_rome_api",
+      "confidence": 0.8
     },
     "physicalConstraints": {
       "level": "medium",
@@ -4662,23 +4815,23 @@
     ],
     "source": "official_rome_api",
     "provenance": "generated_rome",
-    "confidence": 0.53,
+    "confidence": 0.92,
     "fieldSources": {
       "id": "official_rome_api",
       "romeCode": "official_rome_api",
       "title": "official_rome_api",
       "domain": "official_rome_api",
       "family": "computed",
-      "appellations": "official_detail_unavailable",
-      "description": "official_detail_unavailable",
+      "appellations": "official_rome_api",
+      "description": "official_rome_api",
       "activities": "not_available_in_connected_sources",
       "requiredSkills": "official_rome_api",
       "optionalSkills": "unknown",
       "softSkills": "official_rome_api",
       "knowledge": "official_rome_api",
-      "workContexts": "official_detail_unavailable",
+      "workContexts": "official_rome_api",
       "constraints": "computed_low_confidence",
-      "accessConditions": "official_detail_unavailable",
+      "accessConditions": "official_rome_api",
       "requiredDiplomaLevel": "not_available_in_connected_sources",
       "recommendedDiplomaLevel": "not_available_in_connected_sources",
       "requiredCertifications": "not_available_in_connected_sources",
@@ -4687,7 +4840,10 @@
       "transitionTags": "computed",
       "interestTags": "computed",
       "valueTags": "computed",
-      "market": "unknown"
+      "market": "unknown",
+      "romeAppellationRefs": "official_rome_api",
+      "romeWorkContextRefs": "official_rome_api",
+      "romeWorkContextLabels": "official_rome_api"
     },
     "romeSkillLabels": {
       "required": [
@@ -5084,8 +5240,100 @@
         "rawType": "SAVOIR"
       }
     ],
-    "romeWorkContextRefs": [],
-    "romeAppellationRefs": [],
+    "romeWorkContextRefs": [
+      {
+        "officialId": "300795",
+        "label": "Port et manipulation de charges lourdes ou encombrantes",
+        "sourcePath": "$[1][0]",
+        "rawType": "CONDITIONS_TRAVAIL"
+      },
+      {
+        "officialId": "300800",
+        "label": "Station debout prolongée",
+        "sourcePath": "$[1][1]",
+        "rawType": "CONDITIONS_TRAVAIL"
+      },
+      {
+        "officialId": "300803",
+        "label": "Travail de nuit",
+        "sourcePath": "$[1][2]",
+        "rawType": "HORAIRE_ET_DUREE_TRAVAIL"
+      },
+      {
+        "officialId": "23376",
+        "label": "Travail les week-ends et jours fériés",
+        "sourcePath": "$[1][3]",
+        "rawType": "HORAIRE_ET_DUREE_TRAVAIL"
+      },
+      {
+        "officialId": "403095",
+        "label": "Travail selon un rythme irrégulier et des pics d'activité",
+        "sourcePath": "$[1][4]",
+        "rawType": "HORAIRE_ET_DUREE_TRAVAIL"
+      },
+      {
+        "officialId": "403103",
+        "label": "Salarié secteur privé (CDI, CDD)",
+        "sourcePath": "$[1][5]",
+        "rawType": "STATUT_EMPLOI"
+      },
+      {
+        "officialId": "405307",
+        "label": "Commerce de proximité",
+        "sourcePath": "$[1][6]",
+        "rawType": "TYPE_STRUCTURE_ACCUEIL"
+      },
+      {
+        "officialId": "300811",
+        "label": "Etablissement de restauration collective",
+        "sourcePath": "$[1][7]",
+        "rawType": "TYPE_STRUCTURE_ACCUEIL"
+      }
+    ],
+    "romeAppellationRefs": [
+      {
+        "officialId": "38444",
+        "label": "Boulanger-viennoisier / Boulangère-viennoisière",
+        "sourcePath": "$[0][0]",
+        "rawType": null
+      },
+      {
+        "officialId": "11574",
+        "label": "Boulanger-pâtissier / Boulangère-pâtissière",
+        "sourcePath": "$[0][1]",
+        "rawType": null
+      },
+      {
+        "officialId": "17407",
+        "label": "Ouvrier boulanger / Ouvrière boulangère",
+        "sourcePath": "$[0][2]",
+        "rawType": null
+      },
+      {
+        "officialId": "10868",
+        "label": "Aide-boulanger / Aide-boulangère",
+        "sourcePath": "$[0][3]",
+        "rawType": null
+      },
+      {
+        "officialId": "11573",
+        "label": "Boulanger / Boulangère",
+        "sourcePath": "$[0][4]",
+        "rawType": null
+      },
+      {
+        "officialId": "11575",
+        "label": "Boulanger-pâtissier-traiteur / Boulangère-pâtissière-traiteuse",
+        "sourcePath": "$[0][5]",
+        "rawType": null
+      },
+      {
+        "officialId": "11576",
+        "label": "Boulanger-traiteur / Boulangère-traiteuse",
+        "sourcePath": "$[0][6]",
+        "rawType": null
+      }
+    ],
     "romeCertificationRefs": {
       "required": [],
       "recommended": []
@@ -5119,46 +5367,49 @@
       "Certificat de spécialisation boulangerie spécialisée",
       "Boulanger (BM)"
     ],
-    "romeWorkContextLabels": [],
+    "romeWorkContextLabels": [
+      "Port et manipulation de charges lourdes ou encombrantes",
+      "Station debout prolongée",
+      "Travail de nuit",
+      "Travail les week-ends et jours fériés",
+      "Travail selon un rythme irrégulier et des pics d'activité",
+      "Salarié secteur privé (CDI, CDD)",
+      "Commerce de proximité",
+      "Etablissement de restauration collective"
+    ],
     "dataQuality": {
       "status": "generated_partial",
       "missingFields": [
-        "description",
         "activities",
-        "appellations",
-        "workContexts",
-        "accessConditions",
         "requiredDiplomaLevel",
         "recommendedDiplomaLevel"
       ],
       "warnings": [
         "official_rome_generated",
         "computed_constraints_to_verify",
-        "official_detail_unavailable",
-        "missing_description",
         "missing_activities",
-        "missing_appellations",
-        "missing_workContexts",
-        "missing_accessConditions",
         "missing_requiredDiplomaLevel",
         "missing_recommendedDiplomaLevel"
       ],
-      "completenessScore": 0.56,
-      "confidence": 0.53,
+      "completenessScore": 0.81,
+      "confidence": 0.92,
+      "normalizer": "normalizeOfficialRomeJob",
       "relationIndexesAvailable": {
         "skills": true,
-        "contexts": false
+        "contexts": true
       }
     },
     "missingFields": [
-      "description",
       "activities",
-      "appellations",
-      "workContexts",
-      "accessConditions",
       "requiredDiplomaLevel",
       "recommendedDiplomaLevel"
-    ]
+    ],
+    "officialDescription": {
+      "definition": "Le Boulanger, artisan essentiel de notre quotidien, transforme et valorise les matières premières pour régaler nos papilles.\\nPrépare et réalise des produits de boulangerie et de viennoiserie selon les règles d'hygiène et de sécurité alimentaires\\nConçoit de nouvelles recettes de pains et viennoiseries pour diversifier l'offre\\nGère les stocks de matières premières et commande les fournitures nécessaires\\nAssure la cuisson optimale de chaque produit pour garantir la meilleure qualité\\nPeut effectuer la vente de produits de boulangerie et viennoiserie\\nPeut gérer un commerce de détail alimentaire (boulangerie, boulangerie-pâtisserie, ...)",
+      "purpose": null,
+      "characteristicsSummary": null,
+      "source": "official_rome_api"
+    }
   },
   {
     "id": "rome-D1214",
@@ -57597,13 +57848,13 @@
       "Routier / Routière",
       "Conducteur routier / Conductrice routière",
       "Conducteur routier national / Conductrice routière nationale",
-      "Conducteur collecteur / Conductrice collectrice de lait",
-      "Conducteur routier / Conductrice routière de transport de marchandises",
       "Transporteur routier / Transporteuse routière",
       "Chauffeur / Chauffeuse de poids lourd",
       "Conducteur / Conductrice de poids lourd",
+      "Conducteur collecteur / Conductrice collectrice de lait",
       "Camionneur / Camionneuse",
       "Chauffeur routier / Chauffeuse routière",
+      "Conducteur routier / Conductrice routière de transport de marchandises",
       "Conducteur routier régional / Conductrice routière régionale"
     ],
     "description": "Le conducteur de poids lourds conduit, en sécurité un véhicule du groupe lourd (véhicule porteur) nécessitant les permis C ou C1, de façon autonome et optimisée dans le contexte commercial de l'entreprise, pour acheminer d'un point d'enlèvement à un point de livraison des marchandises en courte ou longue distance. \\nParticipe à la protection de l'environnement en adoptant les principes d'écoconduite\\nRespecte les délais, la réglementation en vigueur notamment en matière de temps de conduite et de repos, la réglementation routière, la sécurité et les procédures de l'entreprise\\nPrépare et organise sa mission\\nContrôle l'état de fonctionnement du véhicule et de ses équipements, la présence et la validité des documents obligatoires et signale toute anomalie\\nPeut charger et décharger les marchandises ou superviser les opérations de manutention tout en veillant à leur sécurité et à leur intégrité\\nRenseigne ou fait renseigner les documents de transport\\nMaintient une communication régulière avec le service exploitation pour signaler tout incident\\nReprésente l'image de marque de l'entreprise dans ses relations avec les expéditeurs et destinataires",
@@ -58702,44 +58953,44 @@
         "rawType": null
       },
       {
-        "officialId": "12859",
-        "label": "Conducteur collecteur / Conductrice collectrice de lait",
-        "sourcePath": "$[0][3]",
-        "rawType": null
-      },
-      {
-        "officialId": "13324",
-        "label": "Conducteur routier / Conductrice routière de transport de marchandises",
-        "sourcePath": "$[0][4]",
-        "rawType": null
-      },
-      {
         "officialId": "489102",
         "label": "Transporteur routier / Transporteuse routière",
-        "sourcePath": "$[0][5]",
+        "sourcePath": "$[0][3]",
         "rawType": null
       },
       {
         "officialId": "11989",
         "label": "Chauffeur / Chauffeuse de poids lourd",
-        "sourcePath": "$[0][6]",
+        "sourcePath": "$[0][4]",
         "rawType": null
       },
       {
         "officialId": "13132",
         "label": "Conducteur / Conductrice de poids lourd",
-        "sourcePath": "$[0][7]",
+        "sourcePath": "$[0][5]",
+        "rawType": null
+      },
+      {
+        "officialId": "12859",
+        "label": "Conducteur collecteur / Conductrice collectrice de lait",
+        "sourcePath": "$[0][6]",
         "rawType": null
       },
       {
         "officialId": "11660",
         "label": "Camionneur / Camionneuse",
-        "sourcePath": "$[0][8]",
+        "sourcePath": "$[0][7]",
         "rawType": null
       },
       {
         "officialId": "11996",
         "label": "Chauffeur routier / Chauffeuse routière",
+        "sourcePath": "$[0][8]",
+        "rawType": null
+      },
+      {
+        "officialId": "13324",
+        "label": "Conducteur routier / Conductrice routière de transport de marchandises",
         "sourcePath": "$[0][9]",
         "rawType": null
       },
@@ -76245,7 +76496,7 @@
     "id": "rome-H2502",
     "schemaVersion": "1.0.0",
     "romeCode": "H2502",
-    "title": "Ingénieur / Ingénieure de production",
+    "title": "Responsable d'unité de production industrielle",
     "domain": "Industrie",
     "family": "Industrie",
     "sourceDomain": "Industrie",
@@ -76268,8 +76519,45 @@
         "value": "H2502"
       }
     ],
-    "appellations": [],
-    "description": null,
+    "appellations": [
+      "Ingénieur industriel / Ingénieure industrielle",
+      "Responsable industriel / Responsable industrielle",
+      "Responsable d'unité de production",
+      "Responsable exploitation hydroélectrique",
+      "Responsable d'unité de production industrielle",
+      "Responsable d'exploitation",
+      "Ingénieur / Ingénieure armement de production",
+      "Ingénieur / Ingénieure chef de ligne process de production",
+      "Ingénieur / Ingénieure chimiste de production",
+      "Ingénieur électricien / Ingénieure électricienne de production",
+      "Ingénieur / Ingénieure responsable d'atelier de production",
+      "Ingénieur / Ingénieure en électronique de production",
+      "Ingénieur / Ingénieure en mécanique de production",
+      "Ingénieur / Ingénieure en processus en production",
+      "Ingénieur / Ingénieure énergie de production",
+      "Ingénieur / Ingénieure agronome de production",
+      "Ingénieur / Ingénieure produit en production",
+      "Responsable d'exploitation de fluides",
+      "Ingénieur / Ingénieure automobile de production",
+      "Ingénieur mécanicien / Ingénieure mécanicienne de production",
+      "Ingénieur / Ingénieure process de production",
+      "Ingénieur / Ingénieure responsable d'îlot de production",
+      "Pharmacien / Pharmacienne de production industrielle",
+      "Chef / Cheffe de produit en production industrielle",
+      "Ingénieur / Ingénieure biochimiste de production",
+      "Ingénieur / Ingénieure chef d'atelier de production",
+      "Ingénieur / Ingénieure chef de chaîne de production",
+      "Ingénieur / Ingénieure chef de ligne de production",
+      "Ingénieur / Ingénieure chef d'îlot de production",
+      "Ingénieur électromécanicien / Ingénieure électromécanicienne de production",
+      "Ingénieur électronicien / Ingénieure électronicienne de production",
+      "Ingénieur / Ingénieure en chaudronnerie de production",
+      "Ingénieur / Ingénieure en électromécanique de production",
+      "Ingénieur / Ingénieure de production",
+      "Ingénieur / Ingénieure aéronautique de production",
+      "Ingénieur / Ingénieure en procédés en production"
+    ],
+    "description": "Le Responsable d'unité de production industrielle organise, optimise et supervise les moyens et procédés de fabrication afin d'assurer la production de biens ou de produits dans le respect des impératifs de sécurité, d'environnement, de qualité, de coûts, de délais et de quantité.\\nPeut piloter l'ensemble du processus de production, de l'approvisionnement à l'expédition des produits finis\\nPeut encadrer une équipe ou un service et en gérer le budget",
     "activities": [],
     "skillGroups": [
       {
@@ -76598,7 +76886,19 @@
       "knowledge-rome-477946",
       "knowledge-rome-476804"
     ],
-    "workContexts": [],
+    "workContexts": [
+      "ctx-rome-23382",
+      "ctx-rome-489918",
+      "ctx-rome-38055",
+      "ctx-rome-300804",
+      "ctx-rome-403095",
+      "ctx-rome-300806",
+      "ctx-rome-126450",
+      "ctx-rome-23381",
+      "ctx-rome-403103",
+      "ctx-rome-403106",
+      "ctx-rome-512382"
+    ],
     "constraints": {
       "source": "computed_low_confidence",
       "physical": {
@@ -76625,9 +76925,9 @@
       }
     },
     "accessConditions": {
-      "text": null,
-      "source": "unknown",
-      "confidence": 0
+      "text": "Ce métier est accessible avec un niveau Bac + 2 à Bac + 5 BTS DUT ou Master professionnel, diplôme d'ingénieur dans les secteurs techniques (mécanique, électronique, chimie, ....), complété par une expérience professionnelle en production.\\nLa pratique de l'anglais est requise.\\nLa maîtrise de l'outil informatique (progiciels de gestion de données) peut être requise.",
+      "source": "official_rome_api",
+      "confidence": 0.8
     },
     "physicalConstraints": {
       "level": "medium",
@@ -76701,23 +77001,23 @@
     ],
     "source": "official_rome_api",
     "provenance": "generated_rome",
-    "confidence": 0.53,
+    "confidence": 0.92,
     "fieldSources": {
       "id": "official_rome_api",
       "romeCode": "official_rome_api",
       "title": "official_rome_api",
       "domain": "official_rome_api",
       "family": "computed",
-      "appellations": "official_detail_unavailable",
-      "description": "official_detail_unavailable",
+      "appellations": "official_rome_api",
+      "description": "official_rome_api",
       "activities": "not_available_in_connected_sources",
       "requiredSkills": "official_rome_api",
       "optionalSkills": "unknown",
       "softSkills": "official_rome_api",
       "knowledge": "official_rome_api",
-      "workContexts": "official_detail_unavailable",
+      "workContexts": "official_rome_api",
       "constraints": "computed_low_confidence",
-      "accessConditions": "official_detail_unavailable",
+      "accessConditions": "official_rome_api",
       "requiredDiplomaLevel": "not_available_in_connected_sources",
       "recommendedDiplomaLevel": "not_available_in_connected_sources",
       "requiredCertifications": "not_available_in_connected_sources",
@@ -76726,7 +77026,10 @@
       "transitionTags": "computed",
       "interestTags": "computed",
       "valueTags": "computed",
-      "market": "unknown"
+      "market": "unknown",
+      "romeAppellationRefs": "official_rome_api",
+      "romeWorkContextRefs": "official_rome_api",
+      "romeWorkContextLabels": "official_rome_api"
     },
     "romeSkillLabels": {
       "required": [
@@ -77199,8 +77502,292 @@
         "rawType": "SAVOIR"
       }
     ],
-    "romeWorkContextRefs": [],
-    "romeAppellationRefs": [],
+    "romeWorkContextRefs": [
+      {
+        "officialId": "23382",
+        "label": "En ligne ou ilot de production",
+        "sourcePath": "$[1][0]",
+        "rawType": "CONDITIONS_TRAVAIL"
+      },
+      {
+        "officialId": "489918",
+        "label": "En milieu industriel",
+        "sourcePath": "$[1][1]",
+        "rawType": "CONDITIONS_TRAVAIL"
+      },
+      {
+        "officialId": "38055",
+        "label": "Port d'équipement de protection individuelle (EPI) : gants, chaussures, casque, protections auditives",
+        "sourcePath": "$[1][2]",
+        "rawType": "CONDITIONS_TRAVAIL"
+      },
+      {
+        "officialId": "300804",
+        "label": "Travail en astreinte",
+        "sourcePath": "$[1][3]",
+        "rawType": "HORAIRE_ET_DUREE_TRAVAIL"
+      },
+      {
+        "officialId": "403095",
+        "label": "Travail selon un rythme irrégulier et des pics d'activité",
+        "sourcePath": "$[1][4]",
+        "rawType": "HORAIRE_ET_DUREE_TRAVAIL"
+      },
+      {
+        "officialId": "300806",
+        "label": "Travail en journée",
+        "sourcePath": "$[1][5]",
+        "rawType": "HORAIRE_ET_DUREE_TRAVAIL"
+      },
+      {
+        "officialId": "126450",
+        "label": "Travail posté (2x8, 3x8, 5x8, etc.)",
+        "sourcePath": "$[1][6]",
+        "rawType": "HORAIRE_ET_DUREE_TRAVAIL"
+      },
+      {
+        "officialId": "23381",
+        "label": "Zone régionale",
+        "sourcePath": "$[1][7]",
+        "rawType": "LIEU_ET_DEPLACEMENT"
+      },
+      {
+        "officialId": "403103",
+        "label": "Salarié secteur privé (CDI, CDD)",
+        "sourcePath": "$[1][8]",
+        "rawType": "STATUT_EMPLOI"
+      },
+      {
+        "officialId": "403106",
+        "label": "Travailleur indépendant",
+        "sourcePath": "$[1][9]",
+        "rawType": "STATUT_EMPLOI"
+      },
+      {
+        "officialId": "512382",
+        "label": "Entreprise industrielle",
+        "sourcePath": "$[1][10]",
+        "rawType": "TYPE_STRUCTURE_ACCUEIL"
+      }
+    ],
+    "romeAppellationRefs": [
+      {
+        "officialId": "521815",
+        "label": "Ingénieur industriel / Ingénieure industrielle",
+        "sourcePath": "$[0][0]",
+        "rawType": null
+      },
+      {
+        "officialId": "521854",
+        "label": "Responsable industriel / Responsable industrielle",
+        "sourcePath": "$[0][1]",
+        "rawType": null
+      },
+      {
+        "officialId": "521844",
+        "label": "Responsable d'unité de production",
+        "sourcePath": "$[0][2]",
+        "rawType": null
+      },
+      {
+        "officialId": "19076",
+        "label": "Responsable exploitation hydroélectrique",
+        "sourcePath": "$[0][3]",
+        "rawType": null
+      },
+      {
+        "officialId": "19048",
+        "label": "Responsable d'unité de production industrielle",
+        "sourcePath": "$[0][4]",
+        "rawType": null
+      },
+      {
+        "officialId": "18972",
+        "label": "Responsable d'exploitation",
+        "sourcePath": "$[0][5]",
+        "rawType": null
+      },
+      {
+        "officialId": "15585",
+        "label": "Ingénieur / Ingénieure armement de production",
+        "sourcePath": "$[0][6]",
+        "rawType": null
+      },
+      {
+        "officialId": "15610",
+        "label": "Ingénieur / Ingénieure chef de ligne process de production",
+        "sourcePath": "$[0][7]",
+        "rawType": null
+      },
+      {
+        "officialId": "15612",
+        "label": "Ingénieur / Ingénieure chimiste de production",
+        "sourcePath": "$[0][8]",
+        "rawType": null
+      },
+      {
+        "officialId": "15728",
+        "label": "Ingénieur électricien / Ingénieure électricienne de production",
+        "sourcePath": "$[0][9]",
+        "rawType": null
+      },
+      {
+        "officialId": "15876",
+        "label": "Ingénieur / Ingénieure responsable d'atelier de production",
+        "sourcePath": "$[0][10]",
+        "rawType": null
+      },
+      {
+        "officialId": "15756",
+        "label": "Ingénieur / Ingénieure en électronique de production",
+        "sourcePath": "$[0][11]",
+        "rawType": null
+      },
+      {
+        "officialId": "15769",
+        "label": "Ingénieur / Ingénieure en mécanique de production",
+        "sourcePath": "$[0][12]",
+        "rawType": null
+      },
+      {
+        "officialId": "15779",
+        "label": "Ingénieur / Ingénieure en processus en production",
+        "sourcePath": "$[0][13]",
+        "rawType": null
+      },
+      {
+        "officialId": "15794",
+        "label": "Ingénieur / Ingénieure énergie de production",
+        "sourcePath": "$[0][14]",
+        "rawType": null
+      },
+      {
+        "officialId": "15578",
+        "label": "Ingénieur / Ingénieure agronome de production",
+        "sourcePath": "$[0][15]",
+        "rawType": null
+      },
+      {
+        "officialId": "15866",
+        "label": "Ingénieur / Ingénieure produit en production",
+        "sourcePath": "$[0][16]",
+        "rawType": null
+      },
+      {
+        "officialId": "18976",
+        "label": "Responsable d'exploitation de fluides",
+        "sourcePath": "$[0][17]",
+        "rawType": null
+      },
+      {
+        "officialId": "15589",
+        "label": "Ingénieur / Ingénieure automobile de production",
+        "sourcePath": "$[0][18]",
+        "rawType": null
+      },
+      {
+        "officialId": "15830",
+        "label": "Ingénieur mécanicien / Ingénieure mécanicienne de production",
+        "sourcePath": "$[0][19]",
+        "rawType": null
+      },
+      {
+        "officialId": "15862",
+        "label": "Ingénieur / Ingénieure process de production",
+        "sourcePath": "$[0][20]",
+        "rawType": null
+      },
+      {
+        "officialId": "15877",
+        "label": "Ingénieur / Ingénieure responsable d'îlot de production",
+        "sourcePath": "$[0][21]",
+        "rawType": null
+      },
+      {
+        "officialId": "17684",
+        "label": "Pharmacien / Pharmacienne de production industrielle",
+        "sourcePath": "$[0][22]",
+        "rawType": null
+      },
+      {
+        "officialId": "12224",
+        "label": "Chef / Cheffe de produit en production industrielle",
+        "sourcePath": "$[0][23]",
+        "rawType": null
+      },
+      {
+        "officialId": "15592",
+        "label": "Ingénieur / Ingénieure biochimiste de production",
+        "sourcePath": "$[0][24]",
+        "rawType": null
+      },
+      {
+        "officialId": "15605",
+        "label": "Ingénieur / Ingénieure chef d'atelier de production",
+        "sourcePath": "$[0][25]",
+        "rawType": null
+      },
+      {
+        "officialId": "15608",
+        "label": "Ingénieur / Ingénieure chef de chaîne de production",
+        "sourcePath": "$[0][26]",
+        "rawType": null
+      },
+      {
+        "officialId": "15609",
+        "label": "Ingénieur / Ingénieure chef de ligne de production",
+        "sourcePath": "$[0][27]",
+        "rawType": null
+      },
+      {
+        "officialId": "15611",
+        "label": "Ingénieur / Ingénieure chef d'îlot de production",
+        "sourcePath": "$[0][28]",
+        "rawType": null
+      },
+      {
+        "officialId": "15730",
+        "label": "Ingénieur électromécanicien / Ingénieure électromécanicienne de production",
+        "sourcePath": "$[0][29]",
+        "rawType": null
+      },
+      {
+        "officialId": "15733",
+        "label": "Ingénieur électronicien / Ingénieure électronicienne de production",
+        "sourcePath": "$[0][30]",
+        "rawType": null
+      },
+      {
+        "officialId": "15748",
+        "label": "Ingénieur / Ingénieure en chaudronnerie de production",
+        "sourcePath": "$[0][31]",
+        "rawType": null
+      },
+      {
+        "officialId": "15755",
+        "label": "Ingénieur / Ingénieure en électromécanique de production",
+        "sourcePath": "$[0][32]",
+        "rawType": null
+      },
+      {
+        "officialId": "15658",
+        "label": "Ingénieur / Ingénieure de production",
+        "sourcePath": "$[0][33]",
+        "rawType": null
+      },
+      {
+        "officialId": "15574",
+        "label": "Ingénieur / Ingénieure aéronautique de production",
+        "sourcePath": "$[0][34]",
+        "rawType": null
+      },
+      {
+        "officialId": "15777",
+        "label": "Ingénieur / Ingénieure en procédés en production",
+        "sourcePath": "$[0][35]",
+        "rawType": null
+      }
+    ],
     "romeCertificationRefs": {
       "required": [],
       "recommended": []
@@ -77235,46 +77822,52 @@
       "Documentation technique des opérations",
       "Utilisation de logiciels de gestion de production"
     ],
-    "romeWorkContextLabels": [],
+    "romeWorkContextLabels": [
+      "En ligne ou ilot de production",
+      "En milieu industriel",
+      "Port d'équipement de protection individuelle (EPI) : gants, chaussures, casque, protections auditives",
+      "Travail en astreinte",
+      "Travail selon un rythme irrégulier et des pics d'activité",
+      "Travail en journée",
+      "Travail posté (2x8, 3x8, 5x8, etc.)",
+      "Zone régionale",
+      "Salarié secteur privé (CDI, CDD)",
+      "Travailleur indépendant",
+      "Entreprise industrielle"
+    ],
     "dataQuality": {
       "status": "generated_partial",
       "missingFields": [
-        "description",
         "activities",
-        "appellations",
-        "workContexts",
-        "accessConditions",
         "requiredDiplomaLevel",
         "recommendedDiplomaLevel"
       ],
       "warnings": [
         "official_rome_generated",
         "computed_constraints_to_verify",
-        "official_detail_unavailable",
-        "missing_description",
         "missing_activities",
-        "missing_appellations",
-        "missing_workContexts",
-        "missing_accessConditions",
         "missing_requiredDiplomaLevel",
         "missing_recommendedDiplomaLevel"
       ],
-      "completenessScore": 0.56,
-      "confidence": 0.53,
+      "completenessScore": 0.81,
+      "confidence": 0.92,
+      "normalizer": "normalizeOfficialRomeJob",
       "relationIndexesAvailable": {
         "skills": true,
-        "contexts": false
+        "contexts": true
       }
     },
     "missingFields": [
-      "description",
       "activities",
-      "appellations",
-      "workContexts",
-      "accessConditions",
       "requiredDiplomaLevel",
       "recommendedDiplomaLevel"
-    ]
+    ],
+    "officialDescription": {
+      "definition": "Le Responsable d'unité de production industrielle organise, optimise et supervise les moyens et procédés de fabrication afin d'assurer la production de biens ou de produits dans le respect des impératifs de sécurité, d'environnement, de qualité, de coûts, de délais et de quantité.\\nPeut piloter l'ensemble du processus de production, de l'approvisionnement à l'expédition des produits finis\\nPeut encadrer une équipe ou un service et en gérer le budget",
+      "purpose": null,
+      "characteristicsSummary": null,
+      "source": "official_rome_api"
+    }
   },
   {
     "id": "rome-J1304",
